@@ -34,7 +34,7 @@ here's the full list of the weapons names and their designs
 ### (v0.2)
 
 * **Nameless Blade**
-<img width="168" height="168" alt="image" src="https://github.com/user-attachments/assets/ff799c75-5aa8-4c4b-8043-ad51d35ab8aa" />
+<img width="168" height="168" alt="nameless blade" src="https://github.com/user-attachments/assets/ff799c75-5aa8-4c4b-8043-ad51d35ab8aa" />
 
 * **Hawk Brand**
 <img width="160" height="160" alt="hawk brand" src="https://github.com/user-attachments/assets/1489e608-7049-4450-b3ef-9d7aa4be7122" />
@@ -45,13 +45,115 @@ here's the full list of the weapons names and their designs
 * **Dark Katana**
 <img width="208" height="208" alt="dark katana" src="https://github.com/user-attachments/assets/e489cb87-b0dd-4751-9800-b84203e7f1d5" />
 
-* **Nameless Blade**
-<img width="168" height="168" alt="image" src="https://github.com/user-attachments/assets/ff799c75-5aa8-4c4b-8043-ad51d35ab8aa" />
+* **Broad Sword**
+<img width="216" height="216" alt="broad sword" src="https://github.com/user-attachments/assets/999d4624-3473-4960-82b7-afd61e3879ab" />
 
 
 ### (v0.3)
 
+* **Sickle**
+<img width="128" height="128" alt="sickle" src="https://github.com/user-attachments/assets/30afd40c-33fa-4b71-83f7-a74bbe83f46d" />
+
+* **The First Laugh (First Laugh)**
+<img width="128" height="128" alt="the first laugh" src="https://github.com/user-attachments/assets/f2b9e94d-88bf-4e9e-87f9-bcdc01b7404d" />
+
+* **The Last Laugh (Last Laugh)**
+<img width="128" height="128" alt="the last laugh" src="https://github.com/user-attachments/assets/d97da6b1-8c00-4092-9495-9c6b17db7844" />
+
+* **Nightmare's Bite**
+<img width="128" height="128" alt="nightmare's bite" src="https://github.com/user-attachments/assets/880672b4-e988-49ac-ae06-236be92e8e28" />
+
 * **Dagger**
 <img width="112" height="112" alt="dagger" src="https://github.com/user-attachments/assets/9127b0c5-a12f-4525-ae23-c9440d445649" />
 
+* **Sheer Dagger**
+<img width="88" height="88" alt="sheer dagger" src="https://github.com/user-attachments/assets/6c55d2d5-7e52-4044-8de3-b9aa33e854fc" />
 
+* **Moon Dagger**
+<img width="104" height="104" alt="moon dagger" src="https://github.com/user-attachments/assets/9fbe6d3b-15e1-4b92-97fc-5065ed17ff41" />
+
+* **Fang Of Frost (Frost Fang)**
+<img width="112" height="112" alt="fang of frost" src="https://github.com/user-attachments/assets/d09e3252-4bba-432f-b98b-d8f416f52860" />
+
+* **Soul Knife**
+<img width="128" height="128" alt="soul knife" src="https://github.com/user-attachments/assets/e9ed0793-4a6e-490b-8999-5255e85f7f4c" />
+
+* **Eternal Knife**
+<img width="128" height="128" alt="eternal knife" src="https://github.com/user-attachments/assets/f5e7bc17-49c5-493a-8c47-66b8d8dda25b" />
+
+* **Truthseeker**
+<img width="192" height="192" alt="truthseeker" src="https://github.com/user-attachments/assets/5cb1c88f-cb5a-48c5-8bad-10a71485dfa8" />
+
+* **Claymore**
+<img width="184" height="184" alt="claymore" src="https://github.com/user-attachments/assets/aeebb461-8ded-471c-8279-c8ede29b25e0" />
+
+* **Heartstealer**
+<img width="184" height="184" alt="heartstealer" src="https://github.com/user-attachments/assets/ab57fda1-fbf7-426f-bf94-fab146e47c48" />
+
+* **Great Axeblade**
+<img width="206" height="206" alt="great axeblade" src="https://github.com/user-attachments/assets/5bbdb070-3c1d-411a-afb3-a6c13bf2ea93" />
+
+* **Obsidian Claymore**
+<img width="256" height="256" alt="obsidian claymore" src="https://github.com/user-attachments/assets/631cbb1e-0cd3-4990-8e46-5d164e7dec1c" />
+
+* **Starless Night**
+<img width="256" height="256" alt="starless night" src="https://github.com/user-attachments/assets/1357febf-22d2-4aad-b8bd-c88f2c376c12" />
+
+# **Axe Renames**
+
+### (v0.1)
+
+* **Frost Scythe**
+<img width="256" height="256" alt="frost scythe" src="https://github.com/user-attachments/assets/c0cc4a62-ba7b-4345-8d10-963e90c68565" />
+
+### (v0.3)
+
+* **Sickle**
+<img width="128" height="128" alt="sickle" src="https://github.com/user-attachments/assets/30afd40c-33fa-4b71-83f7-a74bbe83f46d" />
+
+* **The First Laugh (First Laugh)**
+<img width="128" height="128" alt="the first laugh" src="https://github.com/user-attachments/assets/f2b9e94d-88bf-4e9e-87f9-bcdc01b7404d" />
+
+* **The Last Laugh (Last Laugh)**
+<img width="128" height="128" alt="the last laugh" src="https://github.com/user-attachments/assets/d97da6b1-8c00-4092-9495-9c6b17db7844" />
+
+* **Nightmare's Bite**
+<img width="128" height="128" alt="nightmare's bite" src="https://github.com/user-attachments/assets/880672b4-e988-49ac-ae06-236be92e8e28" />
+
+* **Frost Scythe**
+<img width="256" height="256" alt="frost scythe" src="https://github.com/user-attachments/assets/c0cc4a62-ba7b-4345-8d10-963e90c68565" />
+
+# **Bow Renames**
+
+### (v0.3)
+
+* **Bonebow**
+<img width="128" height="128" alt="bonebow" src="https://github.com/user-attachments/assets/f5a8df9d-c2fa-4c45-a2d5-ef927048e3f9" />
+
+* **Hunting Bow**
+<img width="128" height="128" alt="hunting bow" src="https://github.com/user-attachments/assets/b9490d67-43e2-4116-8b3a-70e1de685de9" />
+
+* **Hunter's promise**
+<img width="160" height="160" alt="hunter's promise" src="https://github.com/user-attachments/assets/0d6076e9-8fb4-432c-9c0d-280983fcca78" />
+
+* **Snow Bow**
+<img width="128" height="128" alt="snow bow" src="https://github.com/user-attachments/assets/44239c2c-7552-4430-8f3d-089ffa2664a5" />
+
+* **Winter's Touch**
+<img width="128" height="128" alt="winter's touch" src="https://github.com/user-attachments/assets/b9c68529-bd26-47bf-aee9-bac7cc45423f" />
+
+* **Shivering Bow**
+<img width="160" height="160" alt="shivering bow" src="https://github.com/user-attachments/assets/4b8f1e81-1422-4b25-8b0e-7ebbe32ee3f8" />
+
+# **Trident Renames**
+
+### (v0.2)
+
+* **Spear**
+<img width="208" height="208" alt="spear" src="https://github.com/user-attachments/assets/5b39b4cf-385f-4e68-93d3-6f586a966ae8" />
+
+* **Fortune Spear**
+<img width="232" height="232" alt="fortune spear" src="https://github.com/user-attachments/assets/25a7d5ea-c49a-4d9c-82b3-37dffbb0b11c" />
+
+* **Whispersing Spear**
+<img width="216" height="216" alt="Whispering Tridemt" src="https://github.com/user-attachments/assets/387bd88d-2d0e-431b-9e25-ccc8bb0db1bd" />
