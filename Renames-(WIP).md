@@ -140,5 +140,5 @@ here's the full list of the weapons names and their designs
 * **Fortune Spear**
 <img width="232" height="232" alt="fortune spear" src="https://github.com/user-attachments/assets/25a7d5ea-c49a-4d9c-82b3-37dffbb0b11c" />
 
-* **Whispersing Spear**
-<img width="216" height="216" alt="Whispering Tridemt" src="https://github.com/user-attachments/assets/387bd88d-2d0e-431b-9e25-ccc8bb0db1bd" />
+* **Whispering Spear**
+<img width="216" height="216" alt="Whispering Trident" src="https://github.com/user-attachments/assets/387bd88d-2d0e-431b-9e25-ccc8bb0db1bd" />
