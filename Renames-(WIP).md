@@ -5,7 +5,6 @@ here's the full list of the weapons names and their designs
 
 # **Sword Renames**
 
-### (v0.1)
 * **Cutlass**
 <img width="144" height="144" alt="cutlass" src="https://github.com/user-attachments/assets/023b5928-4dab-44c2-81e6-a9bdbed57b00" />
 
@@ -25,19 +24,16 @@ here's the full list of the weapons names and their designs
 <img width="256" height="256" alt="venom glaive" src="https://github.com/user-attachments/assets/ad2ace56-261f-4c63-8cb8-56b2a72abdea" />
 
 * **Frost Slayer**
-<img width="256" height="256" alt="frost slayer" src="https://github.com/user-attachments/assets/d2049f02-f6d2-4465-abbf-2014fc5d74bc" />
+<img width="256" height="256" alt="frost slayer" src="https://github.com/user-attachments/assets/287422e1-aab9-4f83-a94a-8a1abd901900" />
 
 * **Frost Scythe**
-<img width="256" height="256" alt="frost scythe" src="https://github.com/user-attachments/assets/c0cc4a62-ba7b-4345-8d10-963e90c68565" />
-
-
-### (v0.2)
+<img width="208" height="208" alt="frost scythe" src="https://github.com/user-attachments/assets/4a79b115-d0c0-44ad-9a13-e0e5431ec36c" />
 
 * **Nameless Blade**
 <img width="168" height="168" alt="nameless blade" src="https://github.com/user-attachments/assets/ff799c75-5aa8-4c4b-8043-ad51d35ab8aa" />
 
 * **Hawk Brand**
-<img width="160" height="160" alt="hawk brand" src="https://github.com/user-attachments/assets/1489e608-7049-4450-b3ef-9d7aa4be7122" />
+<img width="160" height="160" alt="hawk brand" src="https://github.com/user-attachments/assets/a64ceaf3-8d0b-4206-9add-1e69c3c02a17" />
 
 * **Master's Katana**
 <img width="184" height="184" alt="master's katana" src="https://github.com/user-attachments/assets/d11da9f4-ef56-42c9-a709-85abdc1fd947" />
@@ -46,10 +42,7 @@ here's the full list of the weapons names and their designs
 <img width="208" height="208" alt="dark katana" src="https://github.com/user-attachments/assets/e489cb87-b0dd-4751-9800-b84203e7f1d5" />
 
 * **Broad Sword**
-<img width="216" height="216" alt="broad sword" src="https://github.com/user-attachments/assets/999d4624-3473-4960-82b7-afd61e3879ab" />
-
-
-### (v0.3)
+<img width="200" height="200" alt="broad sword" src="https://github.com/user-attachments/assets/b06a462d-6fe8-42db-8aaf-024f10847ff7" />
 
 * **Sickle**
 <img width="128" height="128" alt="sickle" src="https://github.com/user-attachments/assets/30afd40c-33fa-4b71-83f7-a74bbe83f46d" />
@@ -85,28 +78,24 @@ here's the full list of the weapons names and their designs
 <img width="192" height="192" alt="truthseeker" src="https://github.com/user-attachments/assets/5cb1c88f-cb5a-48c5-8bad-10a71485dfa8" />
 
 * **Claymore**
-<img width="184" height="184" alt="claymore" src="https://github.com/user-attachments/assets/aeebb461-8ded-471c-8279-c8ede29b25e0" />
+<img width="168" height="168" alt="claymore" src="https://github.com/user-attachments/assets/c1dbf35e-5eff-44e6-9d7e-fe51c6671227" />
 
 * **Heartstealer**
-<img width="184" height="184" alt="heartstealer" src="https://github.com/user-attachments/assets/ab57fda1-fbf7-426f-bf94-fab146e47c48" />
+<img width="168" height="168" alt="heartstealer" src="https://github.com/user-attachments/assets/bcc10558-bc06-4ae6-a377-5ce4970d8557" />
 
 * **Great Axeblade**
-<img width="206" height="206" alt="great axeblade" src="https://github.com/user-attachments/assets/5bbdb070-3c1d-411a-afb3-a6c13bf2ea93" />
+<img width="200" height="200" alt="great axeblade" src="https://github.com/user-attachments/assets/8d1499f1-6d65-4636-a0af-f21de8ae712b" />
 
 * **Obsidian Claymore**
-<img width="256" height="256" alt="obsidian claymore" src="https://github.com/user-attachments/assets/631cbb1e-0cd3-4990-8e46-5d164e7dec1c" />
+<img width="256" height="256" alt="obsidian claymore" src="https://github.com/user-attachments/assets/771db699-83df-48a9-ae2f-0ffba820040c" />
 
 * **Starless Night**
-<img width="256" height="256" alt="starless night" src="https://github.com/user-attachments/assets/1357febf-22d2-4aad-b8bd-c88f2c376c12" />
+<img width="256" height="256" alt="starless night" src="https://github.com/user-attachments/assets/4c4d9624-570c-4564-872d-661feae19e65" />
 
 # **Axe Renames**
 
-### (v0.1)
-
 * **Frost Scythe**
-<img width="256" height="256" alt="frost scythe" src="https://github.com/user-attachments/assets/c0cc4a62-ba7b-4345-8d10-963e90c68565" />
-
-### (v0.3)
+<img width="208" height="208" alt="frost scythe" src="https://github.com/user-attachments/assets/4a79b115-d0c0-44ad-9a13-e0e5431ec36c" />
 
 * **Sickle**
 <img width="128" height="128" alt="sickle" src="https://github.com/user-attachments/assets/30afd40c-33fa-4b71-83f7-a74bbe83f46d" />
@@ -120,12 +109,10 @@ here's the full list of the weapons names and their designs
 * **Nightmare's Bite**
 <img width="128" height="128" alt="nightmare's bite" src="https://github.com/user-attachments/assets/880672b4-e988-49ac-ae06-236be92e8e28" />
 
-* **Frost Scythe**
-<img width="256" height="256" alt="frost scythe" src="https://github.com/user-attachments/assets/c0cc4a62-ba7b-4345-8d10-963e90c68565" />
+* **Great Axeblade**
+<img width="200" height="200" alt="great axeblade" src="https://github.com/user-attachments/assets/8d1499f1-6d65-4636-a0af-f21de8ae712b" />
 
 # **Bow Renames**
-
-### (v0.3)
 
 * **Bonebow**
 <img width="128" height="128" alt="bonebow" src="https://github.com/user-attachments/assets/f5a8df9d-c2fa-4c45-a2d5-ef927048e3f9" />
@@ -146,8 +133,6 @@ here's the full list of the weapons names and their designs
 <img width="160" height="160" alt="shivering bow" src="https://github.com/user-attachments/assets/4b8f1e81-1422-4b25-8b0e-7ebbe32ee3f8" />
 
 # **Trident Renames**
-
-### (v0.2)
 
 * **Spear**
 <img width="208" height="208" alt="spear" src="https://github.com/user-attachments/assets/5b39b4cf-385f-4e68-93d3-6f586a966ae8" />
