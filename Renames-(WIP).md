@@ -32,7 +32,7 @@ here's the full list of the weapons names and their designs
 * **Nameless Blade**
 <img width="168" height="168" alt="nameless blade" src="https://github.com/user-attachments/assets/ff799c75-5aa8-4c4b-8043-ad51d35ab8aa" />
 
-* **Hawk Brand**
+* **Hawkbrand**
 <img width="160" height="160" alt="hawk brand" src="https://github.com/user-attachments/assets/a64ceaf3-8d0b-4206-9add-1e69c3c02a17" />
 
 * **Master's Katana**
