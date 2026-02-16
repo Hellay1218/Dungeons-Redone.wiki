@@ -94,6 +94,9 @@ here's the full list of the weapons names and their designs
 
 # **Axe Renames**
 
+* **Firebrand**
+<img width="160" height="160" alt="firebrand" src="https://github.com/user-attachments/assets/aa7ed642-5bc0-4b0c-8744-ab7a06a24420" />
+
 * **Frost Scythe**
 <img width="208" height="208" alt="frost scythe" src="https://github.com/user-attachments/assets/4a79b115-d0c0-44ad-9a13-e0e5431ec36c" />
 
